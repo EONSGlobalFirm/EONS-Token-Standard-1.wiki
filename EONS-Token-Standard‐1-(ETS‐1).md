@@ -14,13 +14,13 @@
 
 EONS (Enigmatic Omnipresent Network Security) is a blockchain technology initiative focused on developing security-oriented digital tokens and strengthening the integrity of blockchain-based transactions.
 
-EONS Token Standard 1 (EONS-1) introduces a proposed technical framework designed to establish consistent security principles, token management practices, and cryptographic safeguards for digital assets.
+EONS Token Standard 1 (ETS-1) introduces a proposed technical framework designed to establish consistent security principles, token management practices, and cryptographic safeguards for digital assets.
 
 The objective is to create a foundation for secure token development, reliable transaction verification, and improved protection across blockchain networks.
 
 ## 2. Purpose
 
-The purpose of EONS-1 is to establish a security-focused framework for blockchain token development.
+The purpose of ETS-1 is to establish a security-focused framework for blockchain token development.
 
 The standard aims to:
 
