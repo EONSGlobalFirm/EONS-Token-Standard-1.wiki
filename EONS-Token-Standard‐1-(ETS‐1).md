@@ -1,4 +1,4 @@
-# EONS Token Standard 1 (EONS-1)
+# EONS Token Standard 1 (ETS-1)
 
 ### Enigmatic Omnipresent Network Security
 
